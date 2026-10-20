@@ -1,0 +1,126 @@
+import React from 'react';
+import { View, Text, FlatList, Pressable, StyleSheet, Alert } from 'react-native';
+import { colors, type, bristolColors, bristolLabels } from '../theme';
+import { Card } from '../components/ui';
+import { deleteEntry, formatIT } from '../storage';
+
+const MOOD_EMOJI = { 1: '😞', 2: '🙁', 3: '😐', 4: '🙂', 5: '😄' };
+
+const MEAL_LABELS = {
+  colazione: '☕ Colazione',
+  pranzo: '🍝 Pranzo',
+  cena: '🍽️ Cena',
+  spuntino: '🥨 Spuntino',
+};
+
+export default function HistoryScreen({ entries, onChanged }) {
+  const remove = (id) => {
+    Alert.alert('Eliminare questa voce?', 'Non si può annullare.', [
+      { text: 'Annulla', style: 'cancel' },
+      {
+        text: 'Elimina',
+        style: 'destructive',
+        onPress: async () => {
+          await deleteEntry(id);
+          onChanged && onChanged();
+        },
+      },
+    ]);
+  };
+
+  const sorted = [...entries].sort(
+    (a, b) => b.date.localeCompare(a.date) || (b.time || '').localeCompare(a.time || '')
+  );
+
+  if (!sorted.length) {
+    return (
+      <View style={[styles.screen, styles.empty]}>
+        <Text style={{ fontSize: 40, marginBottom: 12 }}>📖</Text>
+        <Text style={type.h2}>Il diario è vuoto</Text>
+        <Text style={[type.small, { textAlign: 'center', marginTop: 6 }]}>
+          Aggiungi la prima voce dalla scheda "Nuova voce".{'\n'}Registra ogni giorno, anche quelli tranquilli.
+        </Text>
+      </View>
+    );
+  }
+
+  return (
+    <View style={styles.screen}>
+      <FlatList
+        data={sorted}
+        keyExtractor={(item) => item.id}
+        contentContainerStyle={{ padding: 16, paddingBottom: 40 }}
+        ListHeaderComponent={
+          <Text style={[type.title, { marginBottom: 12 }]}>Diario</Text>
+        }
+        renderItem={({ item }) => (
+          <Card>
+            <View style={styles.rowTop}>
+              <Text style={[type.body, { fontWeight: '700' }]}>
+                {formatIT(item.date)}
+                {item.time ? `  ·  ${item.time}` : ''}
+              </Text>
+              <Pressable onPress={() => remove(item.id)} hitSlop={10}>
+                <Text style={styles.delete}>✕</Text>
+              </Pressable>
+            </View>
+
+            {item.meal ? (
+              <Text style={[type.small, styles.mealTag]}>
+                {MEAL_LABELS[item.meal] || item.meal}
+              </Text>
+            ) : null}
+
+            {item.bristol ? (
+              <View style={styles.bristolRow}>
+                <View style={[styles.dot, { backgroundColor: bristolColors[item.bristol] }]}>
+                  <Text style={styles.dotText}>{item.bristol}</Text>
+                </View>
+                <Text style={type.small}>{bristolLabels[item.bristol]}</Text>
+              </View>
+            ) : null}
+
+            {item.foods && item.foods.length > 0 && (
+              <Text style={[type.body, { marginTop: 8 }]}>
+                🍽️ {item.foods.join(', ')}
+              </Text>
+            )}
+
+            {item.mood || item.stress ? (
+              <Text style={[type.small, { marginTop: 8 }]}>
+                {MOOD_EMOJI[item.mood] || '😐'} Umore {item.mood}/5   ·   ⚡ Stress {item.stress}/5
+                {item.workIssues ? '   ·   💼 problemi a lavoro' : ''}
+              </Text>
+            ) : null}
+
+            {item.note ? (
+              <Text style={[type.small, styles.note]}>“{item.note}”</Text>
+            ) : null}
+          </Card>
+        )}
+      />
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  screen: { flex: 1, backgroundColor: colors.bg },
+  empty: { alignItems: 'center', justifyContent: 'center', padding: 32 },
+  rowTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+  delete: { color: colors.inkSoft, fontSize: 16, padding: 4 },
+  bristolRow: { flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 8 },
+  dot: {
+    width: 28,
+    height: 28,
+    borderRadius: 14,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  dotText: { color: '#fff', fontWeight: '700', fontSize: 13 },
+  note: { marginTop: 8, fontStyle: 'italic' },
+  mealTag: {
+    marginTop: 6,
+    color: colors.primary,
+    fontWeight: '600',
+  },
+});

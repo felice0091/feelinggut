@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Diario Psicoalimentare",
+    "slug": "diario-psicoalimentare",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F6F3EC",
+    "splash": {
+      "backgroundColor": "#3E5641",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "package": "com.tuonome.diariopsicoalimentare",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#3E5641"
+      },
+      "permissions": []
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "4ef1dde7-67de-4236-96d8-a56a6d44982b"
+      }
+    }
+  }
+}
