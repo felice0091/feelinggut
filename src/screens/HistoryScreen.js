@@ -13,19 +13,23 @@ const MEAL_LABELS = {
   spuntino: '🥨 Spuntino',
 };
 
-export default function HistoryScreen({ entries, onChanged }) {
+export default function HistoryScreen({ entries, onChanged, onEdit }) {
   const remove = (id) => {
-    Alert.alert('Eliminare questa voce?', 'Non si può annullare.', [
-      { text: 'Annulla', style: 'cancel' },
-      {
-        text: 'Elimina',
-        style: 'destructive',
-        onPress: async () => {
-          await deleteEntry(id);
-          onChanged && onChanged();
+    Alert.alert(
+      'Vuoi eliminare questa voce?',
+      'Se devi solo correggere qualcosa, usa ✏️ Modifica. L’eliminazione invece non si può annullare.',
+      [
+        { text: 'Annulla', style: 'cancel' },
+        {
+          text: 'Elimina',
+          style: 'destructive',
+          onPress: async () => {
+            await deleteEntry(id);
+            onChanged && onChanged();
+          },
         },
-      },
-    ]);
+      ]
+    );
   };
 
   const sorted = [...entries].sort(
@@ -38,7 +42,7 @@ export default function HistoryScreen({ entries, onChanged }) {
         <Text style={{ fontSize: 40, marginBottom: 12 }}>📖</Text>
         <Text style={type.h2}>Il diario è vuoto</Text>
         <Text style={[type.small, { textAlign: 'center', marginTop: 6 }]}>
-          Aggiungi la prima voce dalla scheda "Nuova voce".{'\n'}Registra ogni giorno, anche quelli tranquilli.
+          Inizia dalla scheda ✏️ Nuova voce: bastano pochi secondi.{'\n'}Un consiglio: registra ogni giorno, anche quelli tranquilli — è il confronto che fa parlare le statistiche.
         </Text>
       </View>
     );
@@ -56,11 +60,14 @@ export default function HistoryScreen({ entries, onChanged }) {
         renderItem={({ item }) => (
           <Card>
             <View style={styles.rowTop}>
-              <Text style={[type.body, { fontWeight: '700' }]}>
+              <Text style={[type.body, { fontWeight: '700', flex: 1 }]}>
                 {formatIT(item.date)}
                 {item.time ? `  ·  ${item.time}` : ''}
               </Text>
-              <Pressable onPress={() => remove(item.id)} hitSlop={10}>
+              <Pressable onPress={() => onEdit && onEdit(item)} hitSlop={10} style={styles.actionBtn}>
+                <Text style={styles.edit}>✏️</Text>
+              </Pressable>
+              <Pressable onPress={() => remove(item.id)} hitSlop={10} style={styles.actionBtn}>
                 <Text style={styles.delete}>✕</Text>
               </Pressable>
             </View>
@@ -106,8 +113,10 @@ export default function HistoryScreen({ entries, onChanged }) {
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.bg },
   empty: { alignItems: 'center', justifyContent: 'center', padding: 32 },
-  rowTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  delete: { color: colors.inkSoft, fontSize: 16, padding: 4 },
+  rowTop: { flexDirection: 'row', alignItems: 'center' },
+  actionBtn: { paddingHorizontal: 6, paddingVertical: 2 },
+  edit: { fontSize: 15 },
+  delete: { color: colors.inkSoft, fontSize: 16 },
   bristolRow: { flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 8 },
   dot: {
     width: 28,

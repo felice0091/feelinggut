@@ -42,6 +42,14 @@ export async function addEntry(entry) {
   return entries;
 }
 
+// Sostituisce una voce esistente (stesso id)
+export async function updateEntry(updated) {
+  const entries = await loadEntries();
+  const next = entries.map((e) => (e.id === updated.id ? updated : e));
+  await saveEntries(next);
+  return next;
+}
+
 export async function deleteEntry(id) {
   const entries = await loadEntries();
   const next = entries.filter((e) => e.id !== id);
@@ -59,6 +67,20 @@ export function todayISO() {
 export function nowHM() {
   const d = new Date();
   return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+}
+
+// Ora corrente come intero 0..23
+export function nowHour() {
+  return new Date().getHours();
+}
+
+// Minuti correnti arrotondati al passo di 5 (0, 5, 10 … 55)
+export function nowMinute5() {
+  return Math.round(new Date().getMinutes() / 5) * 5 % 60;
+}
+
+export function hmString(h, m) {
+  return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`;
 }
 
 export function shiftISO(iso, days) {

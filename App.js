@@ -16,11 +16,17 @@ const TABS = [
 export default function App() {
   const [tab, setTab] = useState('new');
   const [entries, setEntries] = useState([]);
+  const [editing, setEditing] = useState(null);
 
   const refresh = useCallback(async () => {
     const data = await loadEntries();
     setEntries(data);
   }, []);
+
+  const startEdit = (entry) => {
+    setEditing(entry);
+    setTab('new');
+  };
 
   useEffect(() => {
     refresh();
@@ -35,8 +41,17 @@ export default function App() {
     <SafeAreaView style={styles.safe}>
       <ExpoStatusBar style="dark" />
       <View style={{ flex: 1 }}>
-        {tab === 'new' && <NewEntryScreen onSaved={refresh} knownFoods={knownFoods} />}
-        {tab === 'history' && <HistoryScreen entries={entries} onChanged={refresh} />}
+        {tab === 'new' && (
+          <NewEntryScreen
+            onSaved={refresh}
+            knownFoods={knownFoods}
+            editingEntry={editing}
+            onCancelEdit={() => setEditing(null)}
+          />
+        )}
+        {tab === 'history' && (
+          <HistoryScreen entries={entries} onChanged={refresh} onEdit={startEdit} />
+        )}
         {tab === 'stats' && <StatsScreen entries={entries} />}
       </View>
       <View style={styles.tabbar}>
