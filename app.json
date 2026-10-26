@@ -11,12 +11,15 @@
       "resizeMode": "contain"
     },
     "android": {
-      "package": "com.tuonome.diariopsicoalimentare",
+      "package": "com.feelinggut.app",
       "versionCode": 2,
       "adaptiveIcon": {
         "backgroundColor": "#3E5641"
       },
       "permissions": []
+    },
+    "ios": {
+      "bundleIdentifier": "com.feelinggut.app"
     },
     "assetBundlePatterns": [
       "**/*"
