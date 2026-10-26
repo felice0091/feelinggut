@@ -3,6 +3,7 @@ import { View, Text, FlatList, Pressable, StyleSheet, Alert } from 'react-native
 import { colors, type, bristolColors, bristolLabels } from '../theme';
 import { Card } from '../components/ui';
 import { deleteEntry, formatIT } from '../storage';
+import { APP_NAME, APP_TAGLINE } from '../appInfo';
 
 const MOOD_EMOJI = { 1: '😞', 2: '🙁', 3: '😐', 4: '🙂', 5: '😄' };
 
@@ -40,7 +41,8 @@ export default function HistoryScreen({ entries, onChanged, onEdit }) {
     return (
       <View style={[styles.screen, styles.empty]}>
         <Text style={{ fontSize: 40, marginBottom: 12 }}>📖</Text>
-        <Text style={type.h2}>Il diario è vuoto</Text>
+        <Text style={type.h2}>Benvenuto in {APP_NAME}</Text>
+        <Text style={[type.small, { marginTop: 2 }]}>{APP_TAGLINE}</Text>
         <Text style={[type.small, { textAlign: 'center', marginTop: 6 }]}>
           Inizia dalla scheda ✏️ Nuova voce: bastano pochi secondi.{'\n'}Un consiglio: registra ogni giorno, anche quelli tranquilli — è il confronto che fa parlare le statistiche.
         </Text>

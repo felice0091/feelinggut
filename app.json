@@ -1,8 +1,8 @@
 {
   "expo": {
-    "name": "Diario Psicoalimentare",
-    "slug": "diario-psicoalimentare",
-    "version": "1.0.0",
+    "name": "FeelingGut",
+    "slug": "feelinggut",
+    "version": "2.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "backgroundColor": "#F6F3EC",
@@ -12,7 +12,7 @@
     },
     "android": {
       "package": "com.tuonome.diariopsicoalimentare",
-      "versionCode": 1,
+      "versionCode": 2,
       "adaptiveIcon": {
         "backgroundColor": "#3E5641"
       },
@@ -23,7 +23,7 @@
     ],
     "extra": {
       "eas": {
-        "projectId": "4ef1dde7-67de-4236-96d8-a56a6d44982b"
+        "projectId": "6b606e36-fa17-43a7-a575-18c3b2b06d5b"
       }
     }
   }

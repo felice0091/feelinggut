@@ -2,7 +2,8 @@ import * as FileSystem from 'expo-file-system';
 import * as Sharing from 'expo-sharing';
 import { formatIT, todayISO } from './storage';
 import { bristolLabels } from './theme';
-import { suspectFoods, stressComparison, bristolDistribution, verdict } from './stats';
+import { APP_NAME, APP_VERSION } from './appInfo';
+import { suspectFoods, stressAnalysis, bristolDistribution, verdict, coverage, selfTestSuggestion, GRADE_ORDER } from './stats';
 
 const MEAL_LABELS = {
   colazione: 'Colazione',
@@ -54,15 +55,24 @@ export function toJSON(entries) {
 
 export function toReport(entries) {
   const lines = [];
-  lines.push('DIARIO PSICOALIMENTARE — REPORT');
+  lines.push(`${APP_NAME.toUpperCase()} v${APP_VERSION} — REPORT DEL DIARIO PSICOALIMENTARE`);
   lines.push(`Generato il ${formatIT(todayISO())} · ${entries.length} voci`);
   lines.push('');
 
   // Sintesi
+  const cov = coverage(entries);
+  lines.push(`COPERTURA: ${cov.days} giorni, ${cov.events} evacuazioni (${cov.badEvents} molli/liquide), ${cov.mealDays} giorni con pasti, ${cov.moodDays} giorni con umore/stress`);
+  lines.push('');
   const v = verdict(entries);
-  lines.push('SINTESI');
+  lines.push('SINTESI — ' + v.title);
   lines.push(v.text);
   lines.push('');
+  const test = selfTestSuggestion(v.top && GRADE_ORDER[v.top.grade] >= 3 ? v.top : null);
+  if (test) {
+    lines.push(test.title.toUpperCase());
+    lines.push(test.text);
+    lines.push('');
+  }
 
   const dist = bristolDistribution(entries);
   const totalBm = Object.values(dist).reduce((a, b) => a + b, 0);
@@ -76,23 +86,37 @@ export function toReport(entries) {
 
   const foods = suspectFoods(entries);
   if (foods.length > 0) {
-    lines.push('CIBI SOSPETTI (% episodi molli/liquidi stesso giorno o giorno dopo)');
-    foods.slice(0, 10).forEach((f) => {
-      lines.push(`  ${f.food}: ${Math.round(f.score * 100)}% (${f.badAfter} su ${f.total})`);
+    lines.push('CIBI E CATEGORIE — rischio relativo di feci molli/liquide entro 24 h dal pasto');
+    lines.push('  (con = episodi critici / evacuazioni dopo il cibo; senza = idem senza il cibo)');
+    foods.slice(0, 15).forEach((f) => {
+      lines.push(
+        `  [${f.grade}] ${f.isCategory ? '(categoria) ' : ''}${f.label}: rischio x${f.rr.toFixed(1)}, con ${f.a}/${f.exposed}, senza ${f.c}/${f.notExposed}` +
+        (f.adjustedRR !== undefined ? `, aggiustato x${f.adjustedRR.toFixed(1)}` : '') +
+        (f.bestWindow && GRADE_ORDER[f.grade] >= 2 ? `, finestra ${f.bestWindow.label} (${f.bestWindow.mech})` : '')
+      );
+      f.notes.forEach((n) => lines.push(`      nota: ${n}`));
     });
     lines.push('');
   }
 
-  const cmp = stressComparison(entries);
-  const num = (x) => (x === null ? '-' : x.toFixed(1));
-  const pct = (x) => (x === null ? '-' : Math.round(x * 100) + '%');
-  lines.push('STRESS E LAVORO');
-  lines.push(
-    `  Giorni con feci molli/liquide: stress medio ${num(cmp.badDays.avgStress)}, umore ${num(cmp.badDays.avgMood)}, problemi a lavoro ${pct(cmp.badDays.workPct)}`
-  );
-  lines.push(
-    `  Giorni normali:                stress medio ${num(cmp.normalDays.avgStress)}, umore ${num(cmp.normalDays.avgMood)}, problemi a lavoro ${pct(cmp.normalDays.workPct)}`
-  );
+  const sa = stressAnalysis(entries);
+  const num = (x) => (x === null || x === undefined ? '-' : x.toFixed(2));
+  const pct = (x) => (x === null || x === undefined ? '-' : Math.round(x * 100) + '%');
+  lines.push('STRESS, UMORE E LAVORO');
+  lines.push(`  Giornate critiche (${sa.badDays.days}): stress medio ${num(sa.badDays.avgStress)}, umore ${num(sa.badDays.avgMood)}, problemi a lavoro ${pct(sa.badDays.workPct)}`);
+  lines.push(`  Giornate normali (${sa.normalDays.days}): stress medio ${num(sa.normalDays.avgStress)}, umore ${num(sa.normalDays.avgMood)}, problemi a lavoro ${pct(sa.normalDays.workPct)}`);
+  lines.push(`  Stress alto (>=4) vs basso (<=2) -> giornata critica: rischio x${num(sa.stressRR.rr)} (p=${num(sa.stressRR.p)})`);
+  lines.push(`  Problemi a lavoro -> giornata critica: rischio x${num(sa.workRR.rr)} (p=${num(sa.workRR.p)})`);
+  lines.push(`  Correlazione stress oggi <-> intestino oggi: ${num(sa.rhoSameDay)} (n=${sa.n})`);
+  lines.push(`  Correlazione stress ieri -> intestino oggi: ${num(sa.rhoLag1)} (n=${sa.nLag1})`);
+  lines.push(`  Correlazione intestino ieri -> stress oggi: ${num(sa.rhoReverse)} (n=${sa.nReverse})`);
+  lines.push(`  Correlazione umore <-> intestino: ${num(sa.rhoMood)}`);
+  lines.push('');
+
+  lines.push('METODO');
+  lines.push('  Finestre temporali: 0-2 h (riflesso gastrocolico/osmotico), 2-12 h (fermentazione, tipico FODMAP), 12-48 h (transito).');
+  lines.push('  Rischio relativo con correzione di continuita, test esatto di Fisher unilaterale, aggiustamento di Mantel-Haenszel per il sospetto principale,');
+  lines.push('  analisi dei cibi co-occorrenti, correlazioni di Spearman stesso giorno e ritardate (bidirezionali).');
   lines.push('');
 
   // Cronologia
@@ -154,4 +178,57 @@ export async function exportEntries(entries, format) {
     mimeType,
     dialogTitle: 'Esporta diario psicoalimentare',
   });
+}
+
+// ---------------------------------------------------------------------
+//  IMPORTAZIONE di un backup JSON (esportato da questa app)
+//  Unisce le voci del file a quelle locali senza cancellare nulla.
+// ---------------------------------------------------------------------
+import * as DocumentPicker from 'expo-document-picker';
+import { loadEntries, saveEntries } from './storage';
+
+export async function importEntriesFromFile() {
+  const res = await DocumentPicker.getDocumentAsync({
+    type: ['application/json', 'text/plain', '*/*'],
+    copyToCacheDirectory: true,
+    multiple: false,
+  });
+  if (res.canceled || !res.assets || !res.assets.length) return null;
+
+  const uri = res.assets[0].uri;
+  const raw = await FileSystem.readAsStringAsync(uri, {
+    encoding: FileSystem.EncodingType.UTF8,
+  });
+
+  let parsed;
+  try {
+    parsed = JSON.parse(raw);
+  } catch {
+    throw new Error('Il file non è un backup JSON valido.');
+  }
+  const incoming = Array.isArray(parsed) ? parsed : parsed.entries;
+  if (!Array.isArray(incoming)) {
+    throw new Error('Nel file non trovo le voci del diario.');
+  }
+
+  const valid = incoming.filter(
+    (e) => e && typeof e === 'object' && typeof e.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(e.date)
+  );
+
+  const local = await loadEntries();
+  const byId = new Map();
+  local.forEach((e) => byId.set(e.id, e));
+  let added = 0;
+  valid.forEach((e) => {
+    const id = e.id || `${e.date}-${e.time || ''}-${(e.foods || []).join('|')}-${e.bristol || ''}`;
+    if (!byId.has(id)) {
+      byId.set(id, { ...e, id });
+      added += 1;
+    }
+  });
+  const merged = Array.from(byId.values()).sort(
+    (a, b) => b.date.localeCompare(a.date) || (b.time || '').localeCompare(a.time || '')
+  );
+  await saveEntries(merged);
+  return { total: merged.length, added, inFile: valid.length };
 }
