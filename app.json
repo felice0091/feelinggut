@@ -2,27 +2,54 @@
   "expo": {
     "name": "FeelingGut",
     "slug": "feelinggut",
-    "version": "2.0.0",
+    "version": "3.1.0",
     "orientation": "portrait",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "backgroundColor": "#F6F3EC",
-    "splash": {
-      "backgroundColor": "#3E5641",
-      "resizeMode": "contain"
+    "backgroundColor": "#F4F2F8",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "it.feelinggut.app"
     },
     "android": {
-      "package": "com.feelinggut.app",
-      "versionCode": 2,
+      "package": "it.feelinggut.app",
+      "versionCode": 4,
       "adaptiveIcon": {
-        "backgroundColor": "#3E5641"
+        "backgroundColor": "#2E9E6A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "permissions": []
     },
-    "ios": {
-      "bundleIdentifier": "com.feelinggut.app"
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "FeelingGut",
+      "shortName": "FeelingGut",
+      "themeColor": "#F4F2F8",
+      "backgroundColor": "#F4F2F8",
+      "output": "single",
+      "bundler": "metro"
     },
-    "assetBundlePatterns": [
-      "**/*"
+    "plugins": [
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#F4F2F8"
+        }
+      ],
+      "expo-sharing",
+      [
+        "expo-notifications",
+        {
+          "enableRemoteNotifications": false,
+          "color": "#2E9E6A"
+        }
+      ]
     ],
     "extra": {
       "eas": {

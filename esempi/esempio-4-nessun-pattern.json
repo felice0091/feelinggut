@@ -1,0 +1,4033 @@
+{
+ "app": "feelinggut",
+ "format": 3,
+ "exportedAt": "2026-12-08T15:03:35.183Z",
+ "scenario": {
+  "key": "nessuno",
+  "descrizione": "Nessun colpevole: le feci molli arrivano a caso, indipendentemente da cibo e stress. L’app dovrebbe dire che non trova legami solidi."
+ },
+ "entries": [
+  {
+   "id": "es-404-0",
+   "kind": "meal",
+   "date": "2026-10-20",
+   "time": "07:45",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Biscotti"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792475100000,
+   "updatedAt": 1792475100000
+  },
+  {
+   "id": "es-404-1",
+   "kind": "meal",
+   "date": "2026-10-20",
+   "time": "13:05",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Legumi"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792494300000,
+   "updatedAt": 1792494300000
+  },
+  {
+   "id": "es-404-2",
+   "kind": "meal",
+   "date": "2026-10-20",
+   "time": "20:40",
+   "meal": "cena",
+   "foods": [
+    "Formaggi freschi",
+    "Pane",
+    "Verdure cotte"
+   ],
+   "context": [
+    "abbondante"
+   ],
+   "note": "",
+   "createdAt": 1792521600000,
+   "updatedAt": 1792521600000
+  },
+  {
+   "id": "es-404-3",
+   "kind": "stool",
+   "date": "2026-10-20",
+   "time": "08:25",
+   "bristol": 5,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1792477500000,
+   "updatedAt": 1792477500000
+  },
+  {
+   "id": "es-404-4",
+   "kind": "stool",
+   "date": "2026-10-20",
+   "time": "14:40",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1792500000000,
+   "updatedAt": 1792500000000
+  },
+  {
+   "id": "es-404-5",
+   "kind": "day",
+   "date": "2026-10-20",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 2,
+   "sleep": 4,
+   "water": 1,
+   "activity": 0,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1792526400000,
+   "updatedAt": 1792526400000
+  },
+  {
+   "id": "es-404-6",
+   "kind": "meal",
+   "date": "2026-10-21",
+   "time": "07:10",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Fette biscottate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792559400000,
+   "updatedAt": 1792559400000
+  },
+  {
+   "id": "es-404-7",
+   "kind": "meal",
+   "date": "2026-10-21",
+   "time": "13:10",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Legumi"
+   ],
+   "context": [],
+   "note": "mangiato di corsa alla scrivania",
+   "createdAt": 1792581000000,
+   "updatedAt": 1792581000000
+  },
+  {
+   "id": "es-404-8",
+   "kind": "meal",
+   "date": "2026-10-21",
+   "time": "20:15",
+   "meal": "cena",
+   "foods": [
+    "Hamburger",
+    "Fritti",
+    "Bibite gassate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792606500000,
+   "updatedAt": 1792606500000
+  },
+  {
+   "id": "es-404-9",
+   "kind": "stool",
+   "date": "2026-10-21",
+   "time": "08:45",
+   "bristol": 6,
+   "urgency": false,
+   "pain": 2,
+   "note": "",
+   "createdAt": 1792565100000,
+   "updatedAt": 1792565100000
+  },
+  {
+   "id": "es-404-a",
+   "kind": "day",
+   "date": "2026-10-21",
+   "time": "22:00",
+   "mood": 3,
+   "stress": 4,
+   "sleep": 3,
+   "water": 2,
+   "activity": 0,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1792612800000,
+   "updatedAt": 1792612800000
+  },
+  {
+   "id": "es-404-b",
+   "kind": "meal",
+   "date": "2026-10-22",
+   "time": "07:20",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Fette biscottate",
+    "Marmellata"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792646400000,
+   "updatedAt": 1792646400000
+  },
+  {
+   "id": "es-404-c",
+   "kind": "meal",
+   "date": "2026-10-22",
+   "time": "13:40",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Formaggi stagionati"
+   ],
+   "context": [
+    "fretta"
+   ],
+   "note": "",
+   "createdAt": 1792669200000,
+   "updatedAt": 1792669200000
+  },
+  {
+   "id": "es-404-d",
+   "kind": "meal",
+   "date": "2026-10-22",
+   "time": "20:45",
+   "meal": "cena",
+   "foods": [
+    "Hamburger",
+    "Fritti",
+    "Bibite gassate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792694700000,
+   "updatedAt": 1792694700000
+  },
+  {
+   "id": "es-404-e",
+   "kind": "stool",
+   "date": "2026-10-22",
+   "time": "08:40",
+   "bristol": 2,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1792651200000,
+   "updatedAt": 1792651200000
+  },
+  {
+   "id": "es-404-f",
+   "kind": "stool",
+   "date": "2026-10-22",
+   "time": "14:10",
+   "bristol": 6,
+   "urgency": false,
+   "pain": 2,
+   "note": "",
+   "createdAt": 1792671000000,
+   "updatedAt": 1792671000000
+  },
+  {
+   "id": "es-404-g",
+   "kind": "day",
+   "date": "2026-10-22",
+   "time": "22:00",
+   "mood": 3,
+   "stress": 4,
+   "sleep": 3,
+   "water": 3,
+   "activity": 0,
+   "workIssues": true,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1792699200000,
+   "updatedAt": 1792699200000
+  },
+  {
+   "id": "es-404-h",
+   "kind": "meal",
+   "date": "2026-10-23",
+   "time": "07:35",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Fette biscottate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792733700000,
+   "updatedAt": 1792733700000
+  },
+  {
+   "id": "es-404-i",
+   "kind": "meal",
+   "date": "2026-10-23",
+   "time": "13:05",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792753500000,
+   "updatedAt": 1792753500000
+  },
+  {
+   "id": "es-404-j",
+   "kind": "meal",
+   "date": "2026-10-23",
+   "time": "16:30",
+   "meal": "spuntino",
+   "foods": [
+    "Gelato"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792765800000,
+   "updatedAt": 1792765800000
+  },
+  {
+   "id": "es-404-k",
+   "kind": "meal",
+   "date": "2026-10-23",
+   "time": "20:50",
+   "meal": "cena",
+   "foods": [
+    "Pesce",
+    "Patate",
+    "Verdure cotte"
+   ],
+   "context": [
+    "abbondante"
+   ],
+   "note": "",
+   "createdAt": 1792781400000,
+   "updatedAt": 1792781400000
+  },
+  {
+   "id": "es-404-l",
+   "kind": "stool",
+   "date": "2026-10-23",
+   "time": "08:20",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1792736400000,
+   "updatedAt": 1792736400000
+  },
+  {
+   "id": "es-404-m",
+   "kind": "day",
+   "date": "2026-10-23",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 4,
+   "sleep": 4,
+   "water": 2,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1792785600000,
+   "updatedAt": 1792785600000
+  },
+  {
+   "id": "es-404-n",
+   "kind": "meal",
+   "date": "2026-10-24",
+   "time": "07:45",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Uova"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792820700000,
+   "updatedAt": 1792820700000
+  },
+  {
+   "id": "es-404-o",
+   "kind": "meal",
+   "date": "2026-10-24",
+   "time": "13:30",
+   "meal": "pranzo",
+   "foods": [
+    "Panino",
+    "Mozzarella"
+   ],
+   "context": [
+    "fretta"
+   ],
+   "note": "",
+   "createdAt": 1792841400000,
+   "updatedAt": 1792841400000
+  },
+  {
+   "id": "es-404-p",
+   "kind": "meal",
+   "date": "2026-10-24",
+   "time": "20:30",
+   "meal": "cena",
+   "foods": [
+    "Pasta",
+    "Aglio e cipolla",
+    "Pesce"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792866600000,
+   "updatedAt": 1792866600000
+  },
+  {
+   "id": "es-404-q",
+   "kind": "stool",
+   "date": "2026-10-24",
+   "time": "08:30",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1792823400000,
+   "updatedAt": 1792823400000
+  },
+  {
+   "id": "es-404-r",
+   "kind": "stool",
+   "date": "2026-10-24",
+   "time": "14:30",
+   "bristol": 6,
+   "urgency": true,
+   "pain": 1,
+   "note": "",
+   "createdAt": 1792845000000,
+   "updatedAt": 1792845000000
+  },
+  {
+   "id": "es-404-s",
+   "kind": "day",
+   "date": "2026-10-24",
+   "time": "22:00",
+   "mood": 3,
+   "stress": 4,
+   "sleep": 4,
+   "water": 3,
+   "activity": 2,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1792872000000,
+   "updatedAt": 1792872000000
+  },
+  {
+   "id": "es-404-t",
+   "kind": "meal",
+   "date": "2026-10-25",
+   "time": "07:20",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Latte",
+    "Biscotti"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792909200000,
+   "updatedAt": 1792909200000
+  },
+  {
+   "id": "es-404-u",
+   "kind": "meal",
+   "date": "2026-10-25",
+   "time": "16:40",
+   "meal": "spuntino",
+   "foods": [
+    "Merendine"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792942800000,
+   "updatedAt": 1792942800000
+  },
+  {
+   "id": "es-404-v",
+   "kind": "meal",
+   "date": "2026-10-25",
+   "time": "20:40",
+   "meal": "cena",
+   "foods": [
+    "Uova",
+    "Verdure cotte",
+    "Riso"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792957200000,
+   "updatedAt": 1792957200000
+  },
+  {
+   "id": "es-404-w",
+   "kind": "stool",
+   "date": "2026-10-25",
+   "time": "08:30",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1792913400000,
+   "updatedAt": 1792913400000
+  },
+  {
+   "id": "es-404-x",
+   "kind": "stool",
+   "date": "2026-10-25",
+   "time": "14:35",
+   "bristol": 6,
+   "urgency": true,
+   "pain": 2,
+   "note": "",
+   "createdAt": 1792935300000,
+   "updatedAt": 1792935300000
+  },
+  {
+   "id": "es-404-y",
+   "kind": "day",
+   "date": "2026-10-25",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 4,
+   "water": 3,
+   "activity": 2,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1792962000000,
+   "updatedAt": 1792962000000
+  },
+  {
+   "id": "es-404-z",
+   "kind": "meal",
+   "date": "2026-10-26",
+   "time": "07:40",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Fette biscottate",
+    "Marmellata"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1792996800000,
+   "updatedAt": 1792996800000
+  },
+  {
+   "id": "es-404-10",
+   "kind": "meal",
+   "date": "2026-10-26",
+   "time": "13:00",
+   "meal": "pranzo",
+   "foods": [
+    "Patate",
+    "Carne rossa"
+   ],
+   "context": [
+    "fretta"
+   ],
+   "note": "",
+   "createdAt": 1793016000000,
+   "updatedAt": 1793016000000
+  },
+  {
+   "id": "es-404-11",
+   "kind": "meal",
+   "date": "2026-10-26",
+   "time": "20:35",
+   "meal": "cena",
+   "foods": [
+    "Pasta",
+    "Aglio e cipolla",
+    "Pesce"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793043300000,
+   "updatedAt": 1793043300000
+  },
+  {
+   "id": "es-404-12",
+   "kind": "stool",
+   "date": "2026-10-26",
+   "time": "08:40",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793000400000,
+   "updatedAt": 1793000400000
+  },
+  {
+   "id": "es-404-13",
+   "kind": "stool",
+   "date": "2026-10-26",
+   "time": "14:25",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793021100000,
+   "updatedAt": 1793021100000
+  },
+  {
+   "id": "es-404-14",
+   "kind": "day",
+   "date": "2026-10-26",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 4,
+   "sleep": 3,
+   "water": 3,
+   "activity": 0,
+   "workIssues": true,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1793048400000,
+   "updatedAt": 1793048400000
+  },
+  {
+   "id": "es-404-15",
+   "kind": "meal",
+   "date": "2026-10-27",
+   "time": "07:35",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Latte",
+    "Biscotti"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793082900000,
+   "updatedAt": 1793082900000
+  },
+  {
+   "id": "es-404-16",
+   "kind": "meal",
+   "date": "2026-10-27",
+   "time": "13:05",
+   "meal": "pranzo",
+   "foods": [
+    "Patate",
+    "Carne rossa"
+   ],
+   "context": [],
+   "note": "mangiato di corsa alla scrivania",
+   "createdAt": 1793102700000,
+   "updatedAt": 1793102700000
+  },
+  {
+   "id": "es-404-17",
+   "kind": "meal",
+   "date": "2026-10-27",
+   "time": "16:35",
+   "meal": "spuntino",
+   "foods": [
+    "Gelato"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793115300000,
+   "updatedAt": 1793115300000
+  },
+  {
+   "id": "es-404-18",
+   "kind": "meal",
+   "date": "2026-10-27",
+   "time": "20:30",
+   "meal": "cena",
+   "foods": [
+    "Carne rossa",
+    "Verdure crude"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793129400000,
+   "updatedAt": 1793129400000
+  },
+  {
+   "id": "es-404-19",
+   "kind": "stool",
+   "date": "2026-10-27",
+   "time": "08:30",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793086200000,
+   "updatedAt": 1793086200000
+  },
+  {
+   "id": "es-404-1a",
+   "kind": "day",
+   "date": "2026-10-27",
+   "time": "22:00",
+   "mood": 3,
+   "stress": 4,
+   "sleep": 3,
+   "water": 1,
+   "activity": 1,
+   "workIssues": true,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1793134800000,
+   "updatedAt": 1793134800000
+  },
+  {
+   "id": "es-404-1b",
+   "kind": "meal",
+   "date": "2026-10-28",
+   "time": "07:30",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Fette biscottate",
+    "Marmellata"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793169000000,
+   "updatedAt": 1793169000000
+  },
+  {
+   "id": "es-404-1c",
+   "kind": "meal",
+   "date": "2026-10-28",
+   "time": "13:05",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Legumi"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793189100000,
+   "updatedAt": 1793189100000
+  },
+  {
+   "id": "es-404-1d",
+   "kind": "meal",
+   "date": "2026-10-28",
+   "time": "20:25",
+   "meal": "cena",
+   "foods": [
+    "Uova",
+    "Verdure cotte",
+    "Riso"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793215500000,
+   "updatedAt": 1793215500000
+  },
+  {
+   "id": "es-404-1e",
+   "kind": "stool",
+   "date": "2026-10-28",
+   "time": "08:45",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793173500000,
+   "updatedAt": 1793173500000
+  },
+  {
+   "id": "es-404-1f",
+   "kind": "stool",
+   "date": "2026-10-28",
+   "time": "14:10",
+   "bristol": 6,
+   "urgency": true,
+   "pain": 2,
+   "note": "",
+   "createdAt": 1793193000000,
+   "updatedAt": 1793193000000
+  },
+  {
+   "id": "es-404-1g",
+   "kind": "day",
+   "date": "2026-10-28",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 4,
+   "water": 2,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1793221200000,
+   "updatedAt": 1793221200000
+  },
+  {
+   "id": "es-404-1h",
+   "kind": "meal",
+   "date": "2026-10-29",
+   "time": "07:30",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Biscotti"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793255400000,
+   "updatedAt": 1793255400000
+  },
+  {
+   "id": "es-404-1i",
+   "kind": "meal",
+   "date": "2026-10-29",
+   "time": "13:25",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Formaggi stagionati"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793276700000,
+   "updatedAt": 1793276700000
+  },
+  {
+   "id": "es-404-1j",
+   "kind": "meal",
+   "date": "2026-10-29",
+   "time": "20:25",
+   "meal": "cena",
+   "foods": [
+    "Hamburger",
+    "Fritti",
+    "Bibite gassate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793301900000,
+   "updatedAt": 1793301900000
+  },
+  {
+   "id": "es-404-1k",
+   "kind": "stool",
+   "date": "2026-10-29",
+   "time": "08:35",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793259300000,
+   "updatedAt": 1793259300000
+  },
+  {
+   "id": "es-404-1l",
+   "kind": "day",
+   "date": "2026-10-29",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 2,
+   "sleep": 4,
+   "water": 3,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1793307600000,
+   "updatedAt": 1793307600000
+  },
+  {
+   "id": "es-404-1m",
+   "kind": "meal",
+   "date": "2026-10-30",
+   "time": "07:40",
+   "meal": "colazione",
+   "foods": [
+    "Cappuccino",
+    "Cornetto"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793342400000,
+   "updatedAt": 1793342400000
+  },
+  {
+   "id": "es-404-1n",
+   "kind": "meal",
+   "date": "2026-10-30",
+   "time": "13:30",
+   "meal": "pranzo",
+   "foods": [
+    "Panino",
+    "Mozzarella"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793363400000,
+   "updatedAt": 1793363400000
+  },
+  {
+   "id": "es-404-1o",
+   "kind": "meal",
+   "date": "2026-10-30",
+   "time": "16:35",
+   "meal": "spuntino",
+   "foods": [
+    "Caffè"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793374500000,
+   "updatedAt": 1793374500000
+  },
+  {
+   "id": "es-404-1p",
+   "kind": "meal",
+   "date": "2026-10-30",
+   "time": "20:25",
+   "meal": "cena",
+   "foods": [
+    "Hamburger",
+    "Fritti",
+    "Bibite gassate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793388300000,
+   "updatedAt": 1793388300000
+  },
+  {
+   "id": "es-404-1q",
+   "kind": "stool",
+   "date": "2026-10-30",
+   "time": "08:30",
+   "bristol": 2,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793345400000,
+   "updatedAt": 1793345400000
+  },
+  {
+   "id": "es-404-1r",
+   "kind": "stool",
+   "date": "2026-10-30",
+   "time": "14:20",
+   "bristol": 2,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793366400000,
+   "updatedAt": 1793366400000
+  },
+  {
+   "id": "es-404-1s",
+   "kind": "day",
+   "date": "2026-10-30",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 4,
+   "water": 3,
+   "activity": 0,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1793394000000,
+   "updatedAt": 1793394000000
+  },
+  {
+   "id": "es-404-1t",
+   "kind": "meal",
+   "date": "2026-10-31",
+   "time": "07:30",
+   "meal": "colazione",
+   "foods": [
+    "Yogurt",
+    "Cereali"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793428200000,
+   "updatedAt": 1793428200000
+  },
+  {
+   "id": "es-404-1u",
+   "kind": "meal",
+   "date": "2026-10-31",
+   "time": "13:10",
+   "meal": "pranzo",
+   "foods": [
+    "Riso",
+    "Pesce",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793448600000,
+   "updatedAt": 1793448600000
+  },
+  {
+   "id": "es-404-1v",
+   "kind": "meal",
+   "date": "2026-10-31",
+   "time": "16:40",
+   "meal": "spuntino",
+   "foods": [
+    "Mela"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793461200000,
+   "updatedAt": 1793461200000
+  },
+  {
+   "id": "es-404-1w",
+   "kind": "meal",
+   "date": "2026-10-31",
+   "time": "20:20",
+   "meal": "cena",
+   "foods": [
+    "Hamburger",
+    "Fritti",
+    "Bibite gassate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793474400000,
+   "updatedAt": 1793474400000
+  },
+  {
+   "id": "es-404-1x",
+   "kind": "stool",
+   "date": "2026-10-31",
+   "time": "08:45",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793432700000,
+   "updatedAt": 1793432700000
+  },
+  {
+   "id": "es-404-1y",
+   "kind": "day",
+   "date": "2026-10-31",
+   "time": "22:00",
+   "mood": 3,
+   "stress": 3,
+   "sleep": 3,
+   "water": 2,
+   "activity": 2,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1793480400000,
+   "updatedAt": 1793480400000
+  },
+  {
+   "id": "es-404-1z",
+   "kind": "meal",
+   "date": "2026-11-01",
+   "time": "07:15",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Fette biscottate",
+    "Marmellata"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793513700000,
+   "updatedAt": 1793513700000
+  },
+  {
+   "id": "es-404-20",
+   "kind": "meal",
+   "date": "2026-11-01",
+   "time": "13:30",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Formaggi stagionati"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793536200000,
+   "updatedAt": 1793536200000
+  },
+  {
+   "id": "es-404-21",
+   "kind": "meal",
+   "date": "2026-11-01",
+   "time": "20:40",
+   "meal": "cena",
+   "foods": [
+    "Pesce",
+    "Patate",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793562000000,
+   "updatedAt": 1793562000000
+  },
+  {
+   "id": "es-404-22",
+   "kind": "stool",
+   "date": "2026-11-01",
+   "time": "08:30",
+   "bristol": 7,
+   "urgency": true,
+   "pain": 1,
+   "note": "",
+   "createdAt": 1793518200000,
+   "updatedAt": 1793518200000
+  },
+  {
+   "id": "es-404-23",
+   "kind": "stool",
+   "date": "2026-11-01",
+   "time": "14:40",
+   "bristol": 5,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793540400000,
+   "updatedAt": 1793540400000
+  },
+  {
+   "id": "es-404-24",
+   "kind": "day",
+   "date": "2026-11-01",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 2,
+   "sleep": 4,
+   "water": 3,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1793566800000,
+   "updatedAt": 1793566800000
+  },
+  {
+   "id": "es-404-25",
+   "kind": "meal",
+   "date": "2026-11-02",
+   "time": "07:40",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Fette biscottate",
+    "Marmellata"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793601600000,
+   "updatedAt": 1793601600000
+  },
+  {
+   "id": "es-404-26",
+   "kind": "meal",
+   "date": "2026-11-02",
+   "time": "13:10",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793621400000,
+   "updatedAt": 1793621400000
+  },
+  {
+   "id": "es-404-27",
+   "kind": "meal",
+   "date": "2026-11-02",
+   "time": "20:30",
+   "meal": "cena",
+   "foods": [
+    "Uova",
+    "Verdure cotte",
+    "Riso"
+   ],
+   "context": [],
+   "note": "cena al ristorante",
+   "createdAt": 1793647800000,
+   "updatedAt": 1793647800000
+  },
+  {
+   "id": "es-404-28",
+   "kind": "stool",
+   "date": "2026-11-02",
+   "time": "08:40",
+   "bristol": 2,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793605200000,
+   "updatedAt": 1793605200000
+  },
+  {
+   "id": "es-404-29",
+   "kind": "meal",
+   "date": "2026-11-03",
+   "time": "07:20",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Uova"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793686800000,
+   "updatedAt": 1793686800000
+  },
+  {
+   "id": "es-404-2a",
+   "kind": "meal",
+   "date": "2026-11-03",
+   "time": "13:35",
+   "meal": "pranzo",
+   "foods": [
+    "Panino",
+    "Mozzarella"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793709300000,
+   "updatedAt": 1793709300000
+  },
+  {
+   "id": "es-404-2b",
+   "kind": "meal",
+   "date": "2026-11-03",
+   "time": "20:40",
+   "meal": "cena",
+   "foods": [
+    "Pollo",
+    "Patate"
+   ],
+   "context": [
+    "abbondante"
+   ],
+   "note": "",
+   "createdAt": 1793734800000,
+   "updatedAt": 1793734800000
+  },
+  {
+   "id": "es-404-2c",
+   "kind": "stool",
+   "date": "2026-11-03",
+   "time": "08:20",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793690400000,
+   "updatedAt": 1793690400000
+  },
+  {
+   "id": "es-404-2d",
+   "kind": "stool",
+   "date": "2026-11-03",
+   "time": "14:20",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793712000000,
+   "updatedAt": 1793712000000
+  },
+  {
+   "id": "es-404-2e",
+   "kind": "day",
+   "date": "2026-11-03",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 4,
+   "water": 1,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1793739600000,
+   "updatedAt": 1793739600000
+  },
+  {
+   "id": "es-404-2f",
+   "kind": "meal",
+   "date": "2026-11-04",
+   "time": "07:40",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Uova"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793774400000,
+   "updatedAt": 1793774400000
+  },
+  {
+   "id": "es-404-2g",
+   "kind": "meal",
+   "date": "2026-11-04",
+   "time": "13:05",
+   "meal": "pranzo",
+   "foods": [
+    "Verdure crude",
+    "Uova",
+    "Pane"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793793900000,
+   "updatedAt": 1793793900000
+  },
+  {
+   "id": "es-404-2h",
+   "kind": "meal",
+   "date": "2026-11-04",
+   "time": "20:50",
+   "meal": "cena",
+   "foods": [
+    "Uova",
+    "Verdure cotte",
+    "Riso"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793821800000,
+   "updatedAt": 1793821800000
+  },
+  {
+   "id": "es-404-2i",
+   "kind": "stool",
+   "date": "2026-11-04",
+   "time": "08:30",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793777400000,
+   "updatedAt": 1793777400000
+  },
+  {
+   "id": "es-404-2j",
+   "kind": "stool",
+   "date": "2026-11-04",
+   "time": "14:45",
+   "bristol": 2,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793799900000,
+   "updatedAt": 1793799900000
+  },
+  {
+   "id": "es-404-2k",
+   "kind": "day",
+   "date": "2026-11-04",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 2,
+   "sleep": 4,
+   "water": 2,
+   "activity": 0,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1793826000000,
+   "updatedAt": 1793826000000
+  },
+  {
+   "id": "es-404-2l",
+   "kind": "meal",
+   "date": "2026-11-05",
+   "time": "07:35",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Uova"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793860500000,
+   "updatedAt": 1793860500000
+  },
+  {
+   "id": "es-404-2m",
+   "kind": "meal",
+   "date": "2026-11-05",
+   "time": "20:15",
+   "meal": "cena",
+   "foods": [
+    "Formaggi freschi",
+    "Pane",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793906100000,
+   "updatedAt": 1793906100000
+  },
+  {
+   "id": "es-404-2n",
+   "kind": "stool",
+   "date": "2026-11-05",
+   "time": "08:20",
+   "bristol": 5,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793863200000,
+   "updatedAt": 1793863200000
+  },
+  {
+   "id": "es-404-2o",
+   "kind": "stool",
+   "date": "2026-11-05",
+   "time": "14:40",
+   "bristol": 6,
+   "urgency": true,
+   "pain": 1,
+   "note": "",
+   "createdAt": 1793886000000,
+   "updatedAt": 1793886000000
+  },
+  {
+   "id": "es-404-2p",
+   "kind": "day",
+   "date": "2026-11-05",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 2,
+   "sleep": 4,
+   "water": 3,
+   "activity": 0,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1793912400000,
+   "updatedAt": 1793912400000
+  },
+  {
+   "id": "es-404-2q",
+   "kind": "meal",
+   "date": "2026-11-06",
+   "time": "07:15",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Latte",
+    "Biscotti"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793945700000,
+   "updatedAt": 1793945700000
+  },
+  {
+   "id": "es-404-2r",
+   "kind": "meal",
+   "date": "2026-11-06",
+   "time": "13:15",
+   "meal": "pranzo",
+   "foods": [
+    "Panino",
+    "Mozzarella"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1793967300000,
+   "updatedAt": 1793967300000
+  },
+  {
+   "id": "es-404-2s",
+   "kind": "meal",
+   "date": "2026-11-06",
+   "time": "20:15",
+   "meal": "cena",
+   "foods": [
+    "Pesce",
+    "Patate",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "cena al ristorante",
+   "createdAt": 1793992500000,
+   "updatedAt": 1793992500000
+  },
+  {
+   "id": "es-404-2t",
+   "kind": "stool",
+   "date": "2026-11-06",
+   "time": "08:20",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1793949600000,
+   "updatedAt": 1793949600000
+  },
+  {
+   "id": "es-404-2u",
+   "kind": "day",
+   "date": "2026-11-06",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 4,
+   "water": 1,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1793998800000,
+   "updatedAt": 1793998800000
+  },
+  {
+   "id": "es-404-2v",
+   "kind": "meal",
+   "date": "2026-11-07",
+   "time": "07:10",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Latte",
+    "Biscotti"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794031800000,
+   "updatedAt": 1794031800000
+  },
+  {
+   "id": "es-404-2w",
+   "kind": "meal",
+   "date": "2026-11-07",
+   "time": "13:35",
+   "meal": "pranzo",
+   "foods": [
+    "Riso",
+    "Pollo"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794054900000,
+   "updatedAt": 1794054900000
+  },
+  {
+   "id": "es-404-2x",
+   "kind": "meal",
+   "date": "2026-11-07",
+   "time": "16:30",
+   "meal": "spuntino",
+   "foods": [
+    "Banana"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794065400000,
+   "updatedAt": 1794065400000
+  },
+  {
+   "id": "es-404-2y",
+   "kind": "meal",
+   "date": "2026-11-07",
+   "time": "20:10",
+   "meal": "cena",
+   "foods": [
+    "Pollo",
+    "Patate"
+   ],
+   "context": [
+    "abbondante"
+   ],
+   "note": "",
+   "createdAt": 1794078600000,
+   "updatedAt": 1794078600000
+  },
+  {
+   "id": "es-404-2z",
+   "kind": "stool",
+   "date": "2026-11-07",
+   "time": "08:25",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1794036300000,
+   "updatedAt": 1794036300000
+  },
+  {
+   "id": "es-404-30",
+   "kind": "stool",
+   "date": "2026-11-07",
+   "time": "14:30",
+   "bristol": 6,
+   "urgency": false,
+   "pain": 2,
+   "note": "",
+   "createdAt": 1794058200000,
+   "updatedAt": 1794058200000
+  },
+  {
+   "id": "es-404-31",
+   "kind": "day",
+   "date": "2026-11-07",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 4,
+   "water": 2,
+   "activity": 2,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1794085200000,
+   "updatedAt": 1794085200000
+  },
+  {
+   "id": "es-404-32",
+   "kind": "meal",
+   "date": "2026-11-08",
+   "time": "07:40",
+   "meal": "colazione",
+   "foods": [
+    "Yogurt",
+    "Cereali"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794120000000,
+   "updatedAt": 1794120000000
+  },
+  {
+   "id": "es-404-33",
+   "kind": "meal",
+   "date": "2026-11-08",
+   "time": "13:05",
+   "meal": "pranzo",
+   "foods": [
+    "Patate",
+    "Carne rossa"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794139500000,
+   "updatedAt": 1794139500000
+  },
+  {
+   "id": "es-404-34",
+   "kind": "meal",
+   "date": "2026-11-08",
+   "time": "20:35",
+   "meal": "cena",
+   "foods": [
+    "Carne rossa",
+    "Verdure crude"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794166500000,
+   "updatedAt": 1794166500000
+  },
+  {
+   "id": "es-404-35",
+   "kind": "stool",
+   "date": "2026-11-08",
+   "time": "08:35",
+   "bristol": 6,
+   "urgency": true,
+   "pain": 1,
+   "note": "",
+   "createdAt": 1794123300000,
+   "updatedAt": 1794123300000
+  },
+  {
+   "id": "es-404-36",
+   "kind": "stool",
+   "date": "2026-11-08",
+   "time": "14:15",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1794143700000,
+   "updatedAt": 1794143700000
+  },
+  {
+   "id": "es-404-37",
+   "kind": "day",
+   "date": "2026-11-08",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 3,
+   "water": 1,
+   "activity": 2,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1794171600000,
+   "updatedAt": 1794171600000
+  },
+  {
+   "id": "es-404-38",
+   "kind": "meal",
+   "date": "2026-11-09",
+   "time": "07:35",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Fette biscottate",
+    "Marmellata"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794206100000,
+   "updatedAt": 1794206100000
+  },
+  {
+   "id": "es-404-39",
+   "kind": "meal",
+   "date": "2026-11-09",
+   "time": "13:40",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Formaggi stagionati"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794228000000,
+   "updatedAt": 1794228000000
+  },
+  {
+   "id": "es-404-3a",
+   "kind": "meal",
+   "date": "2026-11-09",
+   "time": "20:45",
+   "meal": "cena",
+   "foods": [
+    "Sushi"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794253500000,
+   "updatedAt": 1794253500000
+  },
+  {
+   "id": "es-404-3b",
+   "kind": "stool",
+   "date": "2026-11-09",
+   "time": "08:40",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1794210000000,
+   "updatedAt": 1794210000000
+  },
+  {
+   "id": "es-404-3c",
+   "kind": "day",
+   "date": "2026-11-09",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 2,
+   "sleep": 4,
+   "water": 2,
+   "activity": 0,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1794258000000,
+   "updatedAt": 1794258000000
+  },
+  {
+   "id": "es-404-3d",
+   "kind": "meal",
+   "date": "2026-11-10",
+   "time": "07:45",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Uova"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794293100000,
+   "updatedAt": 1794293100000
+  },
+  {
+   "id": "es-404-3e",
+   "kind": "meal",
+   "date": "2026-11-10",
+   "time": "13:15",
+   "meal": "pranzo",
+   "foods": [
+    "Riso",
+    "Pollo"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794312900000,
+   "updatedAt": 1794312900000
+  },
+  {
+   "id": "es-404-3f",
+   "kind": "meal",
+   "date": "2026-11-10",
+   "time": "20:45",
+   "meal": "cena",
+   "foods": [
+    "Carne rossa",
+    "Verdure crude"
+   ],
+   "context": [],
+   "note": "cena al ristorante",
+   "createdAt": 1794339900000,
+   "updatedAt": 1794339900000
+  },
+  {
+   "id": "es-404-3g",
+   "kind": "stool",
+   "date": "2026-11-10",
+   "time": "08:25",
+   "bristol": 6,
+   "urgency": false,
+   "pain": 1,
+   "note": "",
+   "createdAt": 1794295500000,
+   "updatedAt": 1794295500000
+  },
+  {
+   "id": "es-404-3h",
+   "kind": "day",
+   "date": "2026-11-10",
+   "time": "22:00",
+   "mood": 5,
+   "stress": 2,
+   "sleep": 4,
+   "water": 2,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1794344400000,
+   "updatedAt": 1794344400000
+  },
+  {
+   "id": "es-404-3i",
+   "kind": "meal",
+   "date": "2026-11-11",
+   "time": "07:10",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Fette biscottate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794377400000,
+   "updatedAt": 1794377400000
+  },
+  {
+   "id": "es-404-3j",
+   "kind": "meal",
+   "date": "2026-11-11",
+   "time": "13:20",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Legumi"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794399600000,
+   "updatedAt": 1794399600000
+  },
+  {
+   "id": "es-404-3k",
+   "kind": "meal",
+   "date": "2026-11-11",
+   "time": "20:35",
+   "meal": "cena",
+   "foods": [
+    "Pollo",
+    "Patate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794425700000,
+   "updatedAt": 1794425700000
+  },
+  {
+   "id": "es-404-3l",
+   "kind": "stool",
+   "date": "2026-11-11",
+   "time": "08:30",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1794382200000,
+   "updatedAt": 1794382200000
+  },
+  {
+   "id": "es-404-3m",
+   "kind": "stool",
+   "date": "2026-11-11",
+   "time": "14:10",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1794402600000,
+   "updatedAt": 1794402600000
+  },
+  {
+   "id": "es-404-3n",
+   "kind": "day",
+   "date": "2026-11-11",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 4,
+   "water": 1,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1794430800000,
+   "updatedAt": 1794430800000
+  },
+  {
+   "id": "es-404-3o",
+   "kind": "meal",
+   "date": "2026-11-12",
+   "time": "07:45",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Uova"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794465900000,
+   "updatedAt": 1794465900000
+  },
+  {
+   "id": "es-404-3p",
+   "kind": "meal",
+   "date": "2026-11-12",
+   "time": "13:10",
+   "meal": "pranzo",
+   "foods": [
+    "Riso",
+    "Pollo"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794485400000,
+   "updatedAt": 1794485400000
+  },
+  {
+   "id": "es-404-3q",
+   "kind": "meal",
+   "date": "2026-11-12",
+   "time": "16:50",
+   "meal": "spuntino",
+   "foods": [
+    "Mela"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794498600000,
+   "updatedAt": 1794498600000
+  },
+  {
+   "id": "es-404-3r",
+   "kind": "meal",
+   "date": "2026-11-12",
+   "time": "20:30",
+   "meal": "cena",
+   "foods": [
+    "Pasta",
+    "Aglio e cipolla",
+    "Pesce"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794511800000,
+   "updatedAt": 1794511800000
+  },
+  {
+   "id": "es-404-3s",
+   "kind": "stool",
+   "date": "2026-11-12",
+   "time": "08:25",
+   "bristol": 6,
+   "urgency": true,
+   "pain": 1,
+   "note": "",
+   "createdAt": 1794468300000,
+   "updatedAt": 1794468300000
+  },
+  {
+   "id": "es-404-3t",
+   "kind": "stool",
+   "date": "2026-11-12",
+   "time": "14:10",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1794489000000,
+   "updatedAt": 1794489000000
+  },
+  {
+   "id": "es-404-3u",
+   "kind": "day",
+   "date": "2026-11-12",
+   "time": "22:00",
+   "mood": 3,
+   "stress": 3,
+   "sleep": 3,
+   "water": 3,
+   "activity": 0,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1794517200000,
+   "updatedAt": 1794517200000
+  },
+  {
+   "id": "es-404-3v",
+   "kind": "meal",
+   "date": "2026-11-13",
+   "time": "07:45",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Latte",
+    "Biscotti"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794552300000,
+   "updatedAt": 1794552300000
+  },
+  {
+   "id": "es-404-3w",
+   "kind": "meal",
+   "date": "2026-11-13",
+   "time": "13:35",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794573300000,
+   "updatedAt": 1794573300000
+  },
+  {
+   "id": "es-404-3x",
+   "kind": "meal",
+   "date": "2026-11-13",
+   "time": "16:45",
+   "meal": "spuntino",
+   "foods": [
+    "Banana"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794584700000,
+   "updatedAt": 1794584700000
+  },
+  {
+   "id": "es-404-3y",
+   "kind": "meal",
+   "date": "2026-11-13",
+   "time": "20:40",
+   "meal": "cena",
+   "foods": [
+    "Uova",
+    "Verdure cotte",
+    "Riso"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794598800000,
+   "updatedAt": 1794598800000
+  },
+  {
+   "id": "es-404-3z",
+   "kind": "stool",
+   "date": "2026-11-13",
+   "time": "08:20",
+   "bristol": 5,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1794554400000,
+   "updatedAt": 1794554400000
+  },
+  {
+   "id": "es-404-40",
+   "kind": "day",
+   "date": "2026-11-13",
+   "time": "22:00",
+   "mood": 3,
+   "stress": 4,
+   "sleep": 3,
+   "water": 2,
+   "activity": 0,
+   "workIssues": true,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1794603600000,
+   "updatedAt": 1794603600000
+  },
+  {
+   "id": "es-404-41",
+   "kind": "meal",
+   "date": "2026-11-14",
+   "time": "07:15",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Uova"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794636900000,
+   "updatedAt": 1794636900000
+  },
+  {
+   "id": "es-404-42",
+   "kind": "meal",
+   "date": "2026-11-14",
+   "time": "13:20",
+   "meal": "pranzo",
+   "foods": [
+    "Riso",
+    "Pesce",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794658800000,
+   "updatedAt": 1794658800000
+  },
+  {
+   "id": "es-404-43",
+   "kind": "meal",
+   "date": "2026-11-14",
+   "time": "20:40",
+   "meal": "cena",
+   "foods": [
+    "Pasta",
+    "Aglio e cipolla",
+    "Pesce"
+   ],
+   "context": [
+    "abbondante"
+   ],
+   "note": "",
+   "createdAt": 1794685200000,
+   "updatedAt": 1794685200000
+  },
+  {
+   "id": "es-404-44",
+   "kind": "stool",
+   "date": "2026-11-14",
+   "time": "08:30",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1794641400000,
+   "updatedAt": 1794641400000
+  },
+  {
+   "id": "es-404-45",
+   "kind": "stool",
+   "date": "2026-11-14",
+   "time": "14:35",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1794663300000,
+   "updatedAt": 1794663300000
+  },
+  {
+   "id": "es-404-46",
+   "kind": "meal",
+   "date": "2026-11-15",
+   "time": "07:20",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Fette biscottate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794723600000,
+   "updatedAt": 1794723600000
+  },
+  {
+   "id": "es-404-47",
+   "kind": "meal",
+   "date": "2026-11-15",
+   "time": "13:10",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794744600000,
+   "updatedAt": 1794744600000
+  },
+  {
+   "id": "es-404-48",
+   "kind": "meal",
+   "date": "2026-11-15",
+   "time": "20:30",
+   "meal": "cena",
+   "foods": [
+    "Formaggi freschi",
+    "Pane",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794771000000,
+   "updatedAt": 1794771000000
+  },
+  {
+   "id": "es-404-49",
+   "kind": "stool",
+   "date": "2026-11-15",
+   "time": "08:30",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1794727800000,
+   "updatedAt": 1794727800000
+  },
+  {
+   "id": "es-404-4a",
+   "kind": "meal",
+   "date": "2026-11-16",
+   "time": "07:15",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Latte",
+    "Biscotti"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794809700000,
+   "updatedAt": 1794809700000
+  },
+  {
+   "id": "es-404-4b",
+   "kind": "meal",
+   "date": "2026-11-16",
+   "time": "13:05",
+   "meal": "pranzo",
+   "foods": [
+    "Riso",
+    "Pollo"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794830700000,
+   "updatedAt": 1794830700000
+  },
+  {
+   "id": "es-404-4c",
+   "kind": "meal",
+   "date": "2026-11-16",
+   "time": "20:15",
+   "meal": "cena",
+   "foods": [
+    "Pizza",
+    "Birra"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794856500000,
+   "updatedAt": 1794856500000
+  },
+  {
+   "id": "es-404-4d",
+   "kind": "stool",
+   "date": "2026-11-16",
+   "time": "08:30",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1794814200000,
+   "updatedAt": 1794814200000
+  },
+  {
+   "id": "es-404-4e",
+   "kind": "day",
+   "date": "2026-11-16",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 2,
+   "sleep": 4,
+   "water": 3,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1794862800000,
+   "updatedAt": 1794862800000
+  },
+  {
+   "id": "es-404-4f",
+   "kind": "meal",
+   "date": "2026-11-17",
+   "time": "07:40",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Uova"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794897600000,
+   "updatedAt": 1794897600000
+  },
+  {
+   "id": "es-404-4g",
+   "kind": "meal",
+   "date": "2026-11-17",
+   "time": "13:10",
+   "meal": "pranzo",
+   "foods": [
+    "Verdure crude",
+    "Uova",
+    "Pane"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794917400000,
+   "updatedAt": 1794917400000
+  },
+  {
+   "id": "es-404-4h",
+   "kind": "meal",
+   "date": "2026-11-17",
+   "time": "20:40",
+   "meal": "cena",
+   "foods": [
+    "Pasta",
+    "Aglio e cipolla",
+    "Pesce"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794944400000,
+   "updatedAt": 1794944400000
+  },
+  {
+   "id": "es-404-4i",
+   "kind": "stool",
+   "date": "2026-11-17",
+   "time": "08:25",
+   "bristol": 6,
+   "urgency": true,
+   "pain": 2,
+   "note": "",
+   "createdAt": 1794900300000,
+   "updatedAt": 1794900300000
+  },
+  {
+   "id": "es-404-4j",
+   "kind": "day",
+   "date": "2026-11-17",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 4,
+   "water": 1,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1794949200000,
+   "updatedAt": 1794949200000
+  },
+  {
+   "id": "es-404-4k",
+   "kind": "meal",
+   "date": "2026-11-18",
+   "time": "07:40",
+   "meal": "colazione",
+   "foods": [
+    "Yogurt",
+    "Cereali"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1794984000000,
+   "updatedAt": 1794984000000
+  },
+  {
+   "id": "es-404-4l",
+   "kind": "meal",
+   "date": "2026-11-18",
+   "time": "13:35",
+   "meal": "pranzo",
+   "foods": [
+    "Riso",
+    "Pollo"
+   ],
+   "context": [
+    "fretta"
+   ],
+   "note": "",
+   "createdAt": 1795005300000,
+   "updatedAt": 1795005300000
+  },
+  {
+   "id": "es-404-4m",
+   "kind": "meal",
+   "date": "2026-11-18",
+   "time": "20:40",
+   "meal": "cena",
+   "foods": [
+    "Uova",
+    "Verdure cotte",
+    "Riso"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795030800000,
+   "updatedAt": 1795030800000
+  },
+  {
+   "id": "es-404-4n",
+   "kind": "stool",
+   "date": "2026-11-18",
+   "time": "08:20",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1794986400000,
+   "updatedAt": 1794986400000
+  },
+  {
+   "id": "es-404-4o",
+   "kind": "day",
+   "date": "2026-11-18",
+   "time": "22:00",
+   "mood": 2,
+   "stress": 4,
+   "sleep": 3,
+   "water": 1,
+   "activity": 1,
+   "workIssues": true,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1795035600000,
+   "updatedAt": 1795035600000
+  },
+  {
+   "id": "es-404-4p",
+   "kind": "meal",
+   "date": "2026-11-19",
+   "time": "07:35",
+   "meal": "colazione",
+   "foods": [
+    "Cappuccino",
+    "Cornetto"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795070100000,
+   "updatedAt": 1795070100000
+  },
+  {
+   "id": "es-404-4q",
+   "kind": "meal",
+   "date": "2026-11-19",
+   "time": "13:40",
+   "meal": "pranzo",
+   "foods": [
+    "Riso",
+    "Pesce",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795092000000,
+   "updatedAt": 1795092000000
+  },
+  {
+   "id": "es-404-4r",
+   "kind": "meal",
+   "date": "2026-11-19",
+   "time": "20:10",
+   "meal": "cena",
+   "foods": [
+    "Pizza",
+    "Birra"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795115400000,
+   "updatedAt": 1795115400000
+  },
+  {
+   "id": "es-404-4s",
+   "kind": "stool",
+   "date": "2026-11-19",
+   "time": "08:30",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1795073400000,
+   "updatedAt": 1795073400000
+  },
+  {
+   "id": "es-404-4t",
+   "kind": "stool",
+   "date": "2026-11-19",
+   "time": "14:40",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1795095600000,
+   "updatedAt": 1795095600000
+  },
+  {
+   "id": "es-404-4u",
+   "kind": "day",
+   "date": "2026-11-19",
+   "time": "22:00",
+   "mood": 3,
+   "stress": 4,
+   "sleep": 4,
+   "water": 1,
+   "activity": 1,
+   "workIssues": true,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1795122000000,
+   "updatedAt": 1795122000000
+  },
+  {
+   "id": "es-404-4v",
+   "kind": "meal",
+   "date": "2026-11-20",
+   "time": "07:20",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Fette biscottate",
+    "Marmellata"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795155600000,
+   "updatedAt": 1795155600000
+  },
+  {
+   "id": "es-404-4w",
+   "kind": "meal",
+   "date": "2026-11-20",
+   "time": "13:35",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Verdure cotte"
+   ],
+   "context": [
+    "fretta"
+   ],
+   "note": "",
+   "createdAt": 1795178100000,
+   "updatedAt": 1795178100000
+  },
+  {
+   "id": "es-404-4x",
+   "kind": "meal",
+   "date": "2026-11-20",
+   "time": "20:35",
+   "meal": "cena",
+   "foods": [
+    "Pesce",
+    "Patate",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795203300000,
+   "updatedAt": 1795203300000
+  },
+  {
+   "id": "es-404-4y",
+   "kind": "stool",
+   "date": "2026-11-20",
+   "time": "08:30",
+   "bristol": 7,
+   "urgency": true,
+   "pain": 2,
+   "note": "",
+   "createdAt": 1795159800000,
+   "updatedAt": 1795159800000
+  },
+  {
+   "id": "es-404-4z",
+   "kind": "day",
+   "date": "2026-11-20",
+   "time": "22:00",
+   "mood": 2,
+   "stress": 5,
+   "sleep": 3,
+   "water": 2,
+   "activity": 1,
+   "workIssues": true,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1795208400000,
+   "updatedAt": 1795208400000
+  },
+  {
+   "id": "es-404-50",
+   "kind": "meal",
+   "date": "2026-11-21",
+   "time": "07:45",
+   "meal": "colazione",
+   "foods": [
+    "Cappuccino",
+    "Cornetto"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795243500000,
+   "updatedAt": 1795243500000
+  },
+  {
+   "id": "es-404-51",
+   "kind": "meal",
+   "date": "2026-11-21",
+   "time": "13:30",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Legumi"
+   ],
+   "context": [
+    "fretta"
+   ],
+   "note": "",
+   "createdAt": 1795264200000,
+   "updatedAt": 1795264200000
+  },
+  {
+   "id": "es-404-52",
+   "kind": "meal",
+   "date": "2026-11-21",
+   "time": "16:35",
+   "meal": "spuntino",
+   "foods": [
+    "Banana"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795275300000,
+   "updatedAt": 1795275300000
+  },
+  {
+   "id": "es-404-53",
+   "kind": "meal",
+   "date": "2026-11-21",
+   "time": "20:25",
+   "meal": "cena",
+   "foods": [
+    "Uova",
+    "Verdure cotte",
+    "Riso"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795289100000,
+   "updatedAt": 1795289100000
+  },
+  {
+   "id": "es-404-54",
+   "kind": "day",
+   "date": "2026-11-21",
+   "time": "22:00",
+   "mood": 2,
+   "stress": 4,
+   "sleep": 4,
+   "water": 1,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": true,
+   "note": "",
+   "createdAt": 1795294800000,
+   "updatedAt": 1795294800000
+  },
+  {
+   "id": "es-404-55",
+   "kind": "meal",
+   "date": "2026-11-22",
+   "time": "07:10",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Fette biscottate",
+    "Marmellata"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795327800000,
+   "updatedAt": 1795327800000
+  },
+  {
+   "id": "es-404-56",
+   "kind": "meal",
+   "date": "2026-11-22",
+   "time": "13:15",
+   "meal": "pranzo",
+   "foods": [
+    "Panino",
+    "Mozzarella"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795349700000,
+   "updatedAt": 1795349700000
+  },
+  {
+   "id": "es-404-57",
+   "kind": "meal",
+   "date": "2026-11-22",
+   "time": "16:45",
+   "meal": "spuntino",
+   "foods": [
+    "Caffè"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795362300000,
+   "updatedAt": 1795362300000
+  },
+  {
+   "id": "es-404-58",
+   "kind": "meal",
+   "date": "2026-11-22",
+   "time": "20:50",
+   "meal": "cena",
+   "foods": [
+    "Sushi"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795377000000,
+   "updatedAt": 1795377000000
+  },
+  {
+   "id": "es-404-59",
+   "kind": "stool",
+   "date": "2026-11-22",
+   "time": "08:45",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1795333500000,
+   "updatedAt": 1795333500000
+  },
+  {
+   "id": "es-404-5a",
+   "kind": "day",
+   "date": "2026-11-22",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 3,
+   "water": 3,
+   "activity": 2,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1795381200000,
+   "updatedAt": 1795381200000
+  },
+  {
+   "id": "es-404-5b",
+   "kind": "meal",
+   "date": "2026-11-23",
+   "time": "07:25",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Fette biscottate",
+    "Marmellata"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795415100000,
+   "updatedAt": 1795415100000
+  },
+  {
+   "id": "es-404-5c",
+   "kind": "meal",
+   "date": "2026-11-23",
+   "time": "13:10",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795435800000,
+   "updatedAt": 1795435800000
+  },
+  {
+   "id": "es-404-5d",
+   "kind": "meal",
+   "date": "2026-11-23",
+   "time": "20:45",
+   "meal": "cena",
+   "foods": [
+    "Formaggi freschi",
+    "Pane",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795463100000,
+   "updatedAt": 1795463100000
+  },
+  {
+   "id": "es-404-5e",
+   "kind": "stool",
+   "date": "2026-11-23",
+   "time": "08:45",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1795419900000,
+   "updatedAt": 1795419900000
+  },
+  {
+   "id": "es-404-5f",
+   "kind": "meal",
+   "date": "2026-11-24",
+   "time": "07:40",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Uova"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795502400000,
+   "updatedAt": 1795502400000
+  },
+  {
+   "id": "es-404-5g",
+   "kind": "meal",
+   "date": "2026-11-24",
+   "time": "13:35",
+   "meal": "pranzo",
+   "foods": [
+    "Riso",
+    "Pollo"
+   ],
+   "context": [],
+   "note": "mangiato di corsa alla scrivania",
+   "createdAt": 1795523700000,
+   "updatedAt": 1795523700000
+  },
+  {
+   "id": "es-404-5h",
+   "kind": "meal",
+   "date": "2026-11-24",
+   "time": "20:40",
+   "meal": "cena",
+   "foods": [
+    "Sushi"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795549200000,
+   "updatedAt": 1795549200000
+  },
+  {
+   "id": "es-404-5i",
+   "kind": "stool",
+   "date": "2026-11-24",
+   "time": "08:25",
+   "bristol": 2,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1795505100000,
+   "updatedAt": 1795505100000
+  },
+  {
+   "id": "es-404-5j",
+   "kind": "day",
+   "date": "2026-11-24",
+   "time": "22:00",
+   "mood": 3,
+   "stress": 4,
+   "sleep": 3,
+   "water": 2,
+   "activity": 0,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1795554000000,
+   "updatedAt": 1795554000000
+  },
+  {
+   "id": "es-404-5k",
+   "kind": "meal",
+   "date": "2026-11-25",
+   "time": "07:20",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Biscotti"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795587600000,
+   "updatedAt": 1795587600000
+  },
+  {
+   "id": "es-404-5l",
+   "kind": "meal",
+   "date": "2026-11-25",
+   "time": "13:35",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Legumi"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795610100000,
+   "updatedAt": 1795610100000
+  },
+  {
+   "id": "es-404-5m",
+   "kind": "meal",
+   "date": "2026-11-25",
+   "time": "20:45",
+   "meal": "cena",
+   "foods": [
+    "Hamburger",
+    "Fritti",
+    "Bibite gassate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795635900000,
+   "updatedAt": 1795635900000
+  },
+  {
+   "id": "es-404-5n",
+   "kind": "stool",
+   "date": "2026-11-25",
+   "time": "08:40",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1795592400000,
+   "updatedAt": 1795592400000
+  },
+  {
+   "id": "es-404-5o",
+   "kind": "stool",
+   "date": "2026-11-25",
+   "time": "14:15",
+   "bristol": 5,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1795612500000,
+   "updatedAt": 1795612500000
+  },
+  {
+   "id": "es-404-5p",
+   "kind": "day",
+   "date": "2026-11-25",
+   "time": "22:00",
+   "mood": 3,
+   "stress": 3,
+   "sleep": 3,
+   "water": 2,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1795640400000,
+   "updatedAt": 1795640400000
+  },
+  {
+   "id": "es-404-5q",
+   "kind": "meal",
+   "date": "2026-11-26",
+   "time": "07:35",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Uova"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795674900000,
+   "updatedAt": 1795674900000
+  },
+  {
+   "id": "es-404-5r",
+   "kind": "meal",
+   "date": "2026-11-26",
+   "time": "13:40",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Legumi"
+   ],
+   "context": [],
+   "note": "mangiato di corsa alla scrivania",
+   "createdAt": 1795696800000,
+   "updatedAt": 1795696800000
+  },
+  {
+   "id": "es-404-5s",
+   "kind": "meal",
+   "date": "2026-11-26",
+   "time": "20:10",
+   "meal": "cena",
+   "foods": [
+    "Pasta",
+    "Aglio e cipolla",
+    "Pesce"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795720200000,
+   "updatedAt": 1795720200000
+  },
+  {
+   "id": "es-404-5t",
+   "kind": "stool",
+   "date": "2026-11-26",
+   "time": "08:45",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1795679100000,
+   "updatedAt": 1795679100000
+  },
+  {
+   "id": "es-404-5u",
+   "kind": "day",
+   "date": "2026-11-26",
+   "time": "22:00",
+   "mood": 3,
+   "stress": 4,
+   "sleep": 4,
+   "water": 3,
+   "activity": 0,
+   "workIssues": true,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1795726800000,
+   "updatedAt": 1795726800000
+  },
+  {
+   "id": "es-404-5v",
+   "kind": "meal",
+   "date": "2026-11-27",
+   "time": "07:45",
+   "meal": "colazione",
+   "foods": [
+    "Yogurt",
+    "Cereali"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795761900000,
+   "updatedAt": 1795761900000
+  },
+  {
+   "id": "es-404-5w",
+   "kind": "meal",
+   "date": "2026-11-27",
+   "time": "13:15",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Formaggi stagionati"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795781700000,
+   "updatedAt": 1795781700000
+  },
+  {
+   "id": "es-404-5x",
+   "kind": "meal",
+   "date": "2026-11-27",
+   "time": "16:50",
+   "meal": "spuntino",
+   "foods": [
+    "Merendine"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795794600000,
+   "updatedAt": 1795794600000
+  },
+  {
+   "id": "es-404-5y",
+   "kind": "meal",
+   "date": "2026-11-27",
+   "time": "20:20",
+   "meal": "cena",
+   "foods": [
+    "Pollo",
+    "Patate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795807200000,
+   "updatedAt": 1795807200000
+  },
+  {
+   "id": "es-404-5z",
+   "kind": "stool",
+   "date": "2026-11-27",
+   "time": "08:25",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1795764300000,
+   "updatedAt": 1795764300000
+  },
+  {
+   "id": "es-404-60",
+   "kind": "stool",
+   "date": "2026-11-27",
+   "time": "14:25",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1795785900000,
+   "updatedAt": 1795785900000
+  },
+  {
+   "id": "es-404-61",
+   "kind": "day",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 3,
+   "water": 1,
+   "activity": 0,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1795813200000,
+   "updatedAt": 1795813200000
+  },
+  {
+   "id": "es-404-62",
+   "kind": "meal",
+   "date": "2026-11-28",
+   "time": "07:10",
+   "meal": "colazione",
+   "foods": [
+    "Yogurt",
+    "Cereali"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795846200000,
+   "updatedAt": 1795846200000
+  },
+  {
+   "id": "es-404-63",
+   "kind": "meal",
+   "date": "2026-11-28",
+   "time": "13:15",
+   "meal": "pranzo",
+   "foods": [
+    "Panino",
+    "Mozzarella"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795868100000,
+   "updatedAt": 1795868100000
+  },
+  {
+   "id": "es-404-64",
+   "kind": "meal",
+   "date": "2026-11-28",
+   "time": "16:35",
+   "meal": "spuntino",
+   "foods": [
+    "Gelato"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795880100000,
+   "updatedAt": 1795880100000
+  },
+  {
+   "id": "es-404-65",
+   "kind": "stool",
+   "date": "2026-11-28",
+   "time": "08:20",
+   "bristol": 5,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1795850400000,
+   "updatedAt": 1795850400000
+  },
+  {
+   "id": "es-404-66",
+   "kind": "day",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "mood": 3,
+   "stress": 3,
+   "sleep": 4,
+   "water": 1,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1795899600000,
+   "updatedAt": 1795899600000
+  },
+  {
+   "id": "es-404-67",
+   "kind": "meal",
+   "date": "2026-11-29",
+   "time": "07:35",
+   "meal": "colazione",
+   "foods": [
+    "Yogurt",
+    "Cereali"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795934100000,
+   "updatedAt": 1795934100000
+  },
+  {
+   "id": "es-404-68",
+   "kind": "meal",
+   "date": "2026-11-29",
+   "time": "13:00",
+   "meal": "pranzo",
+   "foods": [
+    "Patate",
+    "Carne rossa"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795953600000,
+   "updatedAt": 1795953600000
+  },
+  {
+   "id": "es-404-69",
+   "kind": "meal",
+   "date": "2026-11-29",
+   "time": "20:40",
+   "meal": "cena",
+   "foods": [
+    "Sushi"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1795981200000,
+   "updatedAt": 1795981200000
+  },
+  {
+   "id": "es-404-6a",
+   "kind": "stool",
+   "date": "2026-11-29",
+   "time": "08:25",
+   "bristol": 2,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1795937100000,
+   "updatedAt": 1795937100000
+  },
+  {
+   "id": "es-404-6b",
+   "kind": "stool",
+   "date": "2026-11-29",
+   "time": "14:10",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1795957800000,
+   "updatedAt": 1795957800000
+  },
+  {
+   "id": "es-404-6c",
+   "kind": "day",
+   "date": "2026-11-29",
+   "time": "22:00",
+   "mood": 5,
+   "stress": 1,
+   "sleep": 5,
+   "water": 2,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1795986000000,
+   "updatedAt": 1795986000000
+  },
+  {
+   "id": "es-404-6d",
+   "kind": "meal",
+   "date": "2026-11-30",
+   "time": "07:35",
+   "meal": "colazione",
+   "foods": [
+    "Cappuccino",
+    "Cornetto"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796020500000,
+   "updatedAt": 1796020500000
+  },
+  {
+   "id": "es-404-6e",
+   "kind": "meal",
+   "date": "2026-11-30",
+   "time": "13:15",
+   "meal": "pranzo",
+   "foods": [
+    "Patate",
+    "Carne rossa"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796040900000,
+   "updatedAt": 1796040900000
+  },
+  {
+   "id": "es-404-6f",
+   "kind": "meal",
+   "date": "2026-11-30",
+   "time": "16:40",
+   "meal": "spuntino",
+   "foods": [
+    "Frutta secca"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796053200000,
+   "updatedAt": 1796053200000
+  },
+  {
+   "id": "es-404-6g",
+   "kind": "meal",
+   "date": "2026-11-30",
+   "time": "20:50",
+   "meal": "cena",
+   "foods": [
+    "Uova",
+    "Verdure cotte",
+    "Riso"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796068200000,
+   "updatedAt": 1796068200000
+  },
+  {
+   "id": "es-404-6h",
+   "kind": "stool",
+   "date": "2026-11-30",
+   "time": "08:20",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1796023200000,
+   "updatedAt": 1796023200000
+  },
+  {
+   "id": "es-404-6i",
+   "kind": "stool",
+   "date": "2026-11-30",
+   "time": "14:45",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1796046300000,
+   "updatedAt": 1796046300000
+  },
+  {
+   "id": "es-404-6j",
+   "kind": "day",
+   "date": "2026-11-30",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 2,
+   "sleep": 4,
+   "water": 1,
+   "activity": 0,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1796072400000,
+   "updatedAt": 1796072400000
+  },
+  {
+   "id": "es-404-6k",
+   "kind": "meal",
+   "date": "2026-12-01",
+   "time": "07:25",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Uova"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796106300000,
+   "updatedAt": 1796106300000
+  },
+  {
+   "id": "es-404-6l",
+   "kind": "meal",
+   "date": "2026-12-01",
+   "time": "13:35",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Legumi"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796128500000,
+   "updatedAt": 1796128500000
+  },
+  {
+   "id": "es-404-6m",
+   "kind": "meal",
+   "date": "2026-12-01",
+   "time": "16:30",
+   "meal": "spuntino",
+   "foods": [
+    "Frutta secca"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796139000000,
+   "updatedAt": 1796139000000
+  },
+  {
+   "id": "es-404-6n",
+   "kind": "meal",
+   "date": "2026-12-01",
+   "time": "20:20",
+   "meal": "cena",
+   "foods": [
+    "Pasta",
+    "Aglio e cipolla",
+    "Pesce"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796152800000,
+   "updatedAt": 1796152800000
+  },
+  {
+   "id": "es-404-6o",
+   "kind": "stool",
+   "date": "2026-12-01",
+   "time": "08:20",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1796109600000,
+   "updatedAt": 1796109600000
+  },
+  {
+   "id": "es-404-6p",
+   "kind": "day",
+   "date": "2026-12-01",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 4,
+   "water": 2,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1796158800000,
+   "updatedAt": 1796158800000
+  },
+  {
+   "id": "es-404-6q",
+   "kind": "meal",
+   "date": "2026-12-02",
+   "time": "07:15",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Fette biscottate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796192100000,
+   "updatedAt": 1796192100000
+  },
+  {
+   "id": "es-404-6r",
+   "kind": "meal",
+   "date": "2026-12-02",
+   "time": "13:20",
+   "meal": "pranzo",
+   "foods": [
+    "Pasta",
+    "Legumi"
+   ],
+   "context": [],
+   "note": "mangiato di corsa alla scrivania",
+   "createdAt": 1796214000000,
+   "updatedAt": 1796214000000
+  },
+  {
+   "id": "es-404-6s",
+   "kind": "meal",
+   "date": "2026-12-02",
+   "time": "20:20",
+   "meal": "cena",
+   "foods": [
+    "Uova",
+    "Verdure cotte",
+    "Riso"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796239200000,
+   "updatedAt": 1796239200000
+  },
+  {
+   "id": "es-404-6t",
+   "kind": "stool",
+   "date": "2026-12-02",
+   "time": "08:30",
+   "bristol": 7,
+   "urgency": true,
+   "pain": 1,
+   "note": "",
+   "createdAt": 1796196600000,
+   "updatedAt": 1796196600000
+  },
+  {
+   "id": "es-404-6u",
+   "kind": "day",
+   "date": "2026-12-02",
+   "time": "22:00",
+   "mood": 3,
+   "stress": 4,
+   "sleep": 4,
+   "water": 3,
+   "activity": 0,
+   "workIssues": true,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1796245200000,
+   "updatedAt": 1796245200000
+  },
+  {
+   "id": "es-404-6v",
+   "kind": "meal",
+   "date": "2026-12-03",
+   "time": "07:30",
+   "meal": "colazione",
+   "foods": [
+    "Yogurt",
+    "Cereali"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796279400000,
+   "updatedAt": 1796279400000
+  },
+  {
+   "id": "es-404-6w",
+   "kind": "meal",
+   "date": "2026-12-03",
+   "time": "13:20",
+   "meal": "pranzo",
+   "foods": [
+    "Verdure crude",
+    "Uova",
+    "Pane"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796300400000,
+   "updatedAt": 1796300400000
+  },
+  {
+   "id": "es-404-6x",
+   "kind": "meal",
+   "date": "2026-12-03",
+   "time": "20:45",
+   "meal": "cena",
+   "foods": [
+    "Sushi"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796327100000,
+   "updatedAt": 1796327100000
+  },
+  {
+   "id": "es-404-6y",
+   "kind": "stool",
+   "date": "2026-12-03",
+   "time": "08:35",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1796283300000,
+   "updatedAt": 1796283300000
+  },
+  {
+   "id": "es-404-6z",
+   "kind": "stool",
+   "date": "2026-12-03",
+   "time": "14:35",
+   "bristol": 5,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1796304900000,
+   "updatedAt": 1796304900000
+  },
+  {
+   "id": "es-404-70",
+   "kind": "day",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 4,
+   "water": 2,
+   "activity": 0,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1796331600000,
+   "updatedAt": 1796331600000
+  },
+  {
+   "id": "es-404-71",
+   "kind": "meal",
+   "date": "2026-12-04",
+   "time": "07:30",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Biscotti"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796365800000,
+   "updatedAt": 1796365800000
+  },
+  {
+   "id": "es-404-72",
+   "kind": "meal",
+   "date": "2026-12-04",
+   "time": "13:00",
+   "meal": "pranzo",
+   "foods": [
+    "Verdure crude",
+    "Uova",
+    "Pane"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796385600000,
+   "updatedAt": 1796385600000
+  },
+  {
+   "id": "es-404-73",
+   "kind": "meal",
+   "date": "2026-12-04",
+   "time": "20:50",
+   "meal": "cena",
+   "foods": [
+    "Sushi"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796413800000,
+   "updatedAt": 1796413800000
+  },
+  {
+   "id": "es-404-74",
+   "kind": "stool",
+   "date": "2026-12-04",
+   "time": "08:30",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1796369400000,
+   "updatedAt": 1796369400000
+  },
+  {
+   "id": "es-404-75",
+   "kind": "day",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 2,
+   "sleep": 4,
+   "water": 2,
+   "activity": 0,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1796418000000,
+   "updatedAt": 1796418000000
+  },
+  {
+   "id": "es-404-76",
+   "kind": "meal",
+   "date": "2026-12-05",
+   "time": "07:20",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Uova"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796451600000,
+   "updatedAt": 1796451600000
+  },
+  {
+   "id": "es-404-77",
+   "kind": "meal",
+   "date": "2026-12-05",
+   "time": "13:40",
+   "meal": "pranzo",
+   "foods": [
+    "Panino",
+    "Mozzarella"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796474400000,
+   "updatedAt": 1796474400000
+  },
+  {
+   "id": "es-404-78",
+   "kind": "meal",
+   "date": "2026-12-05",
+   "time": "20:25",
+   "meal": "cena",
+   "foods": [
+    "Sushi"
+   ],
+   "context": [],
+   "note": "cena al ristorante",
+   "createdAt": 1796498700000,
+   "updatedAt": 1796498700000
+  },
+  {
+   "id": "es-404-79",
+   "kind": "stool",
+   "date": "2026-12-05",
+   "time": "08:25",
+   "bristol": 2,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1796455500000,
+   "updatedAt": 1796455500000
+  },
+  {
+   "id": "es-404-7a",
+   "kind": "stool",
+   "date": "2026-12-05",
+   "time": "14:45",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1796478300000,
+   "updatedAt": 1796478300000
+  },
+  {
+   "id": "es-404-7b",
+   "kind": "day",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "mood": 4,
+   "stress": 3,
+   "sleep": 3,
+   "water": 3,
+   "activity": 2,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1796504400000,
+   "updatedAt": 1796504400000
+  },
+  {
+   "id": "es-404-7c",
+   "kind": "meal",
+   "date": "2026-12-06",
+   "time": "07:40",
+   "meal": "colazione",
+   "foods": [
+    "Caffè",
+    "Fette biscottate"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796539200000,
+   "updatedAt": 1796539200000
+  },
+  {
+   "id": "es-404-7d",
+   "kind": "meal",
+   "date": "2026-12-06",
+   "time": "13:35",
+   "meal": "pranzo",
+   "foods": [
+    "Panino",
+    "Mozzarella"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796560500000,
+   "updatedAt": 1796560500000
+  },
+  {
+   "id": "es-404-7e",
+   "kind": "meal",
+   "date": "2026-12-06",
+   "time": "16:35",
+   "meal": "spuntino",
+   "foods": [
+    "Gelato"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796571300000,
+   "updatedAt": 1796571300000
+  },
+  {
+   "id": "es-404-7f",
+   "kind": "meal",
+   "date": "2026-12-06",
+   "time": "20:15",
+   "meal": "cena",
+   "foods": [
+    "Pesce",
+    "Patate",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "cena al ristorante",
+   "createdAt": 1796584500000,
+   "updatedAt": 1796584500000
+  },
+  {
+   "id": "es-404-7g",
+   "kind": "stool",
+   "date": "2026-12-06",
+   "time": "08:25",
+   "bristol": 3,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1796541900000,
+   "updatedAt": 1796541900000
+  },
+  {
+   "id": "es-404-7h",
+   "kind": "day",
+   "date": "2026-12-06",
+   "time": "22:00",
+   "mood": 5,
+   "stress": 1,
+   "sleep": 4,
+   "water": 1,
+   "activity": 1,
+   "workIssues": false,
+   "noStool": false,
+   "note": "",
+   "createdAt": 1796590800000,
+   "updatedAt": 1796590800000
+  },
+  {
+   "id": "es-404-7i",
+   "kind": "meal",
+   "date": "2026-12-07",
+   "time": "07:35",
+   "meal": "colazione",
+   "foods": [
+    "Tè",
+    "Uova"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796625300000,
+   "updatedAt": 1796625300000
+  },
+  {
+   "id": "es-404-7j",
+   "kind": "meal",
+   "date": "2026-12-07",
+   "time": "13:25",
+   "meal": "pranzo",
+   "foods": [
+    "Riso",
+    "Pesce",
+    "Verdure cotte"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796646300000,
+   "updatedAt": 1796646300000
+  },
+  {
+   "id": "es-404-7k",
+   "kind": "meal",
+   "date": "2026-12-07",
+   "time": "16:30",
+   "meal": "spuntino",
+   "foods": [
+    "Mela"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796657400000,
+   "updatedAt": 1796657400000
+  },
+  {
+   "id": "es-404-7l",
+   "kind": "meal",
+   "date": "2026-12-07",
+   "time": "20:35",
+   "meal": "cena",
+   "foods": [
+    "Carne rossa",
+    "Verdure crude"
+   ],
+   "context": [],
+   "note": "",
+   "createdAt": 1796672100000,
+   "updatedAt": 1796672100000
+  },
+  {
+   "id": "es-404-7m",
+   "kind": "stool",
+   "date": "2026-12-07",
+   "time": "08:35",
+   "bristol": 4,
+   "urgency": false,
+   "pain": 0,
+   "note": "",
+   "createdAt": 1796628900000,
+   "updatedAt": 1796628900000
+  },
+  {
+   "id": "es-404-7n",
+   "kind": "stool",
+   "date": "2026-12-07",
+   "time": "14:30",
+   "bristol": 6,
+   "urgency": false,
+   "pain": 2,
+   "note": "",
+   "createdAt": 1796650200000,
+   "updatedAt": 1796650200000
+  }
+ ],
+ "experiments": []
+}
