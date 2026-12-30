@@ -74,7 +74,8 @@ npx eas-cli@latest build -p android --profile production   # .aab per il Play St
 ```
 
 La build avviene sui server Expo e alla fine restituisce un link all'APK.
-Il pacchetto è `it.feelinggut.app` (in `app.json`): cambialo se lo pubblichi.
+Il pacchetto è `it.feelinggut.app` (in `app.json`): è l'identificativo
+definitivo dell'app, non va cambiato.
 
 ## Cosa c'è di nuovo rispetto alla 2.0
 

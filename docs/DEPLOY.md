@@ -181,8 +181,8 @@ npx eas-cli@latest submit -p android
 Prima di ogni nuova versione: aumentare `expo.android.versionCode` e
 `expo.version` in `app.json`, e `APP_VERSION` in `src/lib/appInfo.js`.
 
-Il pacchetto è `it.feelinggut.app`: va cambiato in un identificativo tuo prima
-della prima pubblicazione, poi non si può più cambiare.
+Il pacchetto è `it.feelinggut.app`: è l'identificativo definitivo dell'app e
+dopo la prima pubblicazione non si può più cambiare.
 
 ## 6. iPhone
 
